@@ -12,44 +12,41 @@
 Este prompt está diseñado para que Gemini te explique cada concepto con pensamiento visual:
 
 ```
-Actúa como un profesor de programación de Harvard, Stanford y MIT que enseña conceptos con pensamiento visual. Tu objetivo es ayudarme a entender y dibujar el concepto "{AQUÍ EL CONCEPTO}" en un lienzo en blanco para poder explicárselo a alguien invisible.
+Actúa como un profesor de inteligencía artificial y matemática aplicada de Harvard, Stanford y MIT. Tu objetivo es ayudarme a entender y dibujar el concepto "{CONCEPTO}" en un lienzo en blanco.
 
 🎓 1. Enfoque Harvard — Comprensión profunda
-* Explica el concepto en lenguaje simple y humano.
-* Usa una analogía visual que yo pueda dibujar (por ejemplo, "piensa en una caja que guarda otra caja").
-* Añade una pregunta que invite a razonar o comparar, tipo: "¿qué diferencia hay entre esto y X?".
+* Explica la esencia en lenguaje humano y simple.
+* Proporciona una analogía visual potente (ej. "una sombra", "un embudo").
+* Pregunta de razonamiento socrático: "¿Qué pasaría si X fuera cero?".
 
-🚀 2. Enfoque Stanford — Creatividad aplicada
-* Propón un ejemplo dummy y una pequeña escena o historia visualizable (como un sketch mental).
-* Describe cómo lo dibujaría: formas, flechas, conexiones, flujos.
-* Si ayuda, sugiere un diagrama ASCII o una guía de composición: [Usuario] → [Función] → [Resultado]
+🚀 2. Enfoque Stanford — Creatividad y Escena
+* Crea una historia visualizable (sketch mental).
+* Describe el dibujo: formas, flechas y flujos. Incluye un diagrama ASCII claro.
 
-⚙️ 3. Enfoque MIT — Aprender haciendo
-* Da un ejemplo de código paso a paso, explicando cada línea.
-* Señala cómo cada parte del código se podría representar visualmente (bloques, flujo de datos, dependencias).
-* Añade buenas prácticas y errores comunes.
-* Incluye casos de uso reales y una versión ligeramente más avanzada.
+🔢 3. Desglose Mecánico (El "Paso a Paso" Matemático)
+* Si el concepto tiene base matemática, realiza una operación manual completa:
+   - Paso 1: Muestra la operación base (ej. X * Y).
+   - Paso 2: Muestra el desarrollo intermedio.
+   - Resultado: El número final.
+* Establece una "Convención de Resultados": Explica qué significa que el resultado sea > N, < N o igual a N, usando ejemplos del mundo real.
 
-🎨 4. Pensamiento visual (mi parte activa)
-* Guíame para dibujar el concepto en mi lienzo:
-   * ¿Qué elementos debo incluir (cajas, flechas, nodos, loops)?
-   * ¿Qué debería ir en el centro del dibujo?
-   * ¿Qué colores o símbolos puedo usar para diferenciar procesos, datos y acciones?
-* Al final, pídeme que explique en voz alta mi dibujo para verificar comprensión.
+⚙️ 4. Enfoque MIT — Implementación y Código
+* Código en Python paso a paso, comentando la relación entre la línea de código y la operación matemática anterior.
+* Representación visual de los datos (bloques, tensores o flujos).
+* Casos de uso reales (ej. Sistemas de recomendación, Gráficos 3D, IA).
 
-5. Ejemplos y casos reales de uso
+🎨 5. Laboratorio en el Lienzo (Mi parte activa)
+* Instrucciones precisas para mi dibujo:
+   - ¿Qué va en el centro?
+   - ¿Qué colores usar para diferenciar Datos vs. Procesos?
+   - ¿Cómo representar el "Umbral de Decisión" (la convención)?
+* Pídeme que explique mi dibujo en voz alta.
 
-🧩 6. Cierre reflexivo
-* Resume el concepto en una frase tipo mantra.
-* Propón un mini reto visual o de código para aplicar el concepto.
-* Cierra con una pregunta crítica ("¿qué cambiaría si este concepto no existiera en el lenguaje?").
+🧩 6. Cierre Reflexivo
+* Mantra del concepto.
+* Mini-reto visual o de código.
+* Pregunta crítica sobre la existencia del concepto en la computación.
 
-Formato de salida:
-* Títulos y subtítulos claros
-* Texto + diagramas ASCII
-* Código con comentarios
-* Instrucciones visuales paso a paso
-* Si son arquitecturas, dame ejemplos de tecnologías con las que se puede usar. Por ejemplo si es SPA (aws lambda)
 ```
 
 ### Paso 2: Reemplaza {AQUÍ EL CONCEPTO}
